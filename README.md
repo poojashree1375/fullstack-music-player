@@ -80,7 +80,7 @@ curl -X POST http://localhost:5000/api/songs/favorite \
 
 ## 🎓 About This Project
 
-This project was built as part of the **Full-Stack Web Development Internship** at **WSA Academy** during my internship training.
+This project was built as part of the **Full-Stack Web Development Internship** at **WSA Academy** during my internship.
 
 ---
 
@@ -377,11 +377,11 @@ npm run preview    # serve the production build locally
 ## 🧑‍💻 Usage
 
 1. **Sign up** for an account (or log in if you already have one).
-2. **Browse** the home grid of tracks, or click a tag in the sidebar to load a curated playlist.
+2. **Browse** the home grid of tracks, or click a tag to load a curated playlist.
 3. **Search** from the header — results swap into the main area in real time.
 4. **Click any track** to start playback. The footer player shows the cover, transport controls, scrubber, volume, speed, loop, and shuffle.
 5. **Heart a track** to add it to your favourites — the list persists on your user document and can be replayed from the side menu.
-6. **Edit Profile** (top-right of the side menu) — change name, email, avatar, or rotate your password.
+6. **Edit Profile** — change name, email, avatar, or rotate your password.
 7. **Forgot password?** — enter your email, then click the link Mailtrap sends to land on the reset form.
 
 ---
